@@ -1,0 +1,10 @@
+{
+  "name": "نور الهدى - القرآن الكريم",
+  "description": "تطبيق متكامل لاستماع القرآن الكريم بأصوات نخبة من القراء، مع ميزات الذكاء الاصطناعي للتوصيات المخصصة والورد اليومي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "audio_streaming",
+    "ai_recommendations",
+    "rtl_support"
+  ]
+}
